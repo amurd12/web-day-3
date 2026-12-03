@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Comments are used w/ command / and CSS goes here */
+    </style>
+</head>
+<body>
+    <h1>Amanda's Website</h1>
+    <button id="superFunButton">Super Fun Button</button>
+    <img id="dogPhoto" src="images/dog.jpg" alt="Funny Dog w/ Glasses">
+
+    <script>
+        // This is where Java Scrpit Goes
+        // Every line should end w/ semicolon
+        // Alert makes an alert as soon as you load site
+        alert("Javascript is Working");
+        // variable value that doesnt chage
+        const pi = 3.1415;
+        let name = "Amanda";
+        // if the variable vlaue does chnage
+
+        function example_function() {
+            alert("function stuff goes here")
+        }
+
+        const superFunButton = document.getElementById("superFunButton");
+        
+        function changePageColor() {
+            document.body.style.backgroundColor = "red";
+        }
+
+        superFunButton.addEventListener("click", changePageColor)
+
+        const dogPhoto = document.getElementById("dogPhoto")
+
+        function playBark() {
+            const barkSound = new Audio("sounds/bark.mp3");
+            barkSound.play();
+        }
+
+        dogPhoto.addEventListener("click", playBark)
+
+    </script>
+</body>
+</html>

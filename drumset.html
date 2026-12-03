@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="kickPic" src="images/kick.png">
+    <img id="crashPic" src="images/crash.png">
+    <img id="snarePic" src="images/snare.png">
+    <div></div>
+    <img id="tom1Pic" src="images/tom1.png">
+    <img id="tom2Pic" src="images/tom2.png">
+    <img id="tom3Pic" src="images/tom3.png">
+    <img id="tom4Pic" src="images/tom4.png">
+    <div></div>
+    <button id="superFunButton">CLICK IF YOU LOVE DRUMS</button>
+
+    <script>
+
+        const kickPic = document.getElementById("kickPic");
+
+        function playKick() {
+            const kickSound = new Audio("sounds/kick-bass.mp3");
+            kickSound.play();
+        }
+        kickPic.addEventListener("click", playKick);
+
+
+        const crashPic = document.getElementById("crashPic");
+
+        function playCrash() {
+            const crashSound = new Audio("sounds/crash.mp3")
+            crashSound.play()
+        }
+        crashPic.addEventListener("click", playCrash)
+
+        const snarePic = document.getElementById("snarePic");
+
+        function playSnare() {
+            const snareSound = new Audio("sounds/snare.mp3")
+            snareSound.play()
+        }
+        snarePic.addEventListener("click", playSnare)   
+
+        const tom1Pic = document.getElementById("tom1Pic");
+
+        function playTom1() {
+            const Tom1Sound = new Audio("sounds/tom-1.mp3")
+            Tom1Sound.play()
+        }
+        tom1Pic.addEventListener("click", playTom1)   
+
+        const tom2Pic = document.getElementById("tom2Pic");
+
+        function playTom2() {
+            const Tom2Sound = new Audio("sounds/tom-2.mp3")
+            Tom2Sound.play()
+        }
+        tom2Pic.addEventListener("click", playTom2)   
+
+        const tom3Pic = document.getElementById("tom3Pic");
+
+        function playTom3() {
+            const Tom3Sound = new Audio("sounds/tom-3.mp3")
+            Tom3Sound.play()
+        }
+        tom3Pic.addEventListener("click", playTom3)   
+
+        const tom4Pic = document.getElementById("tom4Pic");
+
+        function playTom4() {
+            const Tom4Sound = new Audio("sounds/tom-4.mp3")
+            Tom4Sound.play()
+        }
+        tom4Pic.addEventListener("click", playTom4)   
+
+
+        const superFunButton = document.getElementById("superFunButton");
+        
+        function changePageColor() {
+            document.body.style.backgroundColor = "green";
+        }
+
+        superFunButton.addEventListener("click", changePageColor)
+
+    </script>
+</body>
+</html>
